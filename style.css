@@ -1,0 +1,201 @@
+:root {
+  --colorpremary: white;
+  --colorsecondary: rgb(216, 216, 216);
+  --colorsecondarys: rgb(233, 232, 232);
+  --colorblack: black;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  margin: 0px;
+  padding: 0px;
+}
+/* Header style */
+header {
+  width: 100%;
+  height: 13vh;
+  float: left;
+  background: var(--colorsecondarys);
+  border-bottom: var(--colorblack);
+}
+header a {
+  text-decoration: none;
+}
+header a h1 {
+  font-size: 18px;
+  line-height: 13vh;
+  font-family: Urbanist;
+  color: var(--colorblack);
+}
+
+header nav {
+  float: right;
+  margin-top: -60px;
+}
+header nav a {
+  margin: 0px 10px;
+  font-family: Urbanist;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--colorblack);
+}
+header nav a:hover {
+  font-size: 18px;
+  transition: 0.3s;
+}
+/* banner */
+#banner-home {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+
+  background: rgba(0, 0, 0, 0.7);
+  background-image: url(download.jpg);
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: multiply;
+  background-repeat: no-repeat;
+}
+.banner-content {
+  margin: auto;
+}
+.banner-content h1 {
+  color: var(--colorpremary);
+  font-family: Urbanist;
+  float: left;
+  font-size: 50px;
+}
+.banner-content p {
+  font-size: 17px;
+  font-family: popins;
+  color: var(--colorpremary);
+}
+.banner-content a {
+  background-color: chocolate;
+  margin-top: 10px 10 px;
+  padding: 10px 10px;
+  border-radius: 5px;
+  font-style: popins;
+  color: var(--colorpremary);
+  float: left;
+  font-family: Urbanist;
+  text-decoration: none;
+}
+.banner-content a:hover {
+  cursor: pointer;
+  background-color: transparent;
+  border: 1px solid;
+}
+/*  */
+#footer-home {
+  background: var(--colorblack);
+  width: 100%;
+  float: left;
+}
+.footer-content {
+  margin: auto;
+}
+.footer-content h3 {
+  font-size: 16px;
+  float: left;
+  font-family: Urbanist;
+  width: 100%;
+  color: var(--colorpremary);
+  text-transform: uppercase;
+  margin-top: 30px;
+  margin-bottom: 12px;
+}
+.footer-content a {
+  width: 100%;
+  color: grey;
+  text-decoration: none;
+  font-size: 15px;
+  font-family: popins;
+  margin: -5px;
+  display: block;
+  padding: 0px 12px;
+}
+/*  */
+#explore {
+  background: var(--colorsecondarys);
+  width: 100%;
+  height: 42vh;
+  float: left;
+}
+.explore-content {
+  margin: auto;
+}
+
+.explore-content h3 {
+  text-transform: uppercase;
+  font-style: Urbanist;
+  font-size: 15px;
+  color: grey;
+  margin-top: 25px;
+}
+.explore-content p {
+  font-size: 28px;
+  font-style: popins;
+  padding: 0px 20px;
+}
+.text-itens p {
+  font-family: Urbanist;
+  font-size: 18px;
+  margin-top: 75px;
+  color: grey;
+}
+.text-itens h4 {
+  font-family: Popins;
+  font-size: 16px;
+  color: grey;
+  padding: 0px 20px;
+}
+ion-icon {
+  margin-right: 6px;
+  float: left;
+}
+/*  */
+#About-home {
+  float: left;
+  width: 100%;
+  background: var(--colorpremary);
+  height: 60vh;
+}
+.Design {
+  font-size: 64px;
+  float: left;
+  margin-top: 65px;
+}
+.About-content .Design {
+  width: 100%;
+  margin-bottom: 25px;
+}
+.About-content h3 {
+  text-transform: uppercase;
+  font-style: Urbanist;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+.About-content p {
+  color: gray;
+  font-family: popins;
+  font-size: 18px;
+  float: left;
+  width: 100%;
+}
+.About-content h4 {
+  font-size: 16px;
+  font-family: Urbanist;
+  color: grey;
+  float: left;
+  width: 100%;
+}
+#col:hover {
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.4);
+}

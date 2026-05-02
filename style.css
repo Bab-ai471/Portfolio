@@ -123,7 +123,7 @@ header nav a:hover {
 #explore {
   background: var(--colorsecondarys);
   width: 100%;
-  height: 42vh;
+  padding: 20px;
   float: left;
 }
 .explore-content {
@@ -163,7 +163,7 @@ ion-icon {
   float: left;
   width: 100%;
   background: var(--colorpremary);
-  height: 60vh;
+  padding: 25px;
 }
 .Design {
   font-size: 64px;
@@ -172,7 +172,7 @@ ion-icon {
 }
 .About-content .Design {
   width: 100%;
-  margin-bottom: 25px;
+  margin-bottom: 20px;
 }
 .About-content h3 {
   text-transform: uppercase;
@@ -198,4 +198,7 @@ ion-icon {
   border-radius: 10px;
   cursor: pointer;
   box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.4);
+}
+#col{
+  padding: 20px;
 }
